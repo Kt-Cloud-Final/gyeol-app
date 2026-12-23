@@ -1,6 +1,6 @@
 -- gyeol 커머스 DB (PostgreSQL 16)
 -- 온프렘 PostgreSQL → AWS Aurora PostgreSQL 이관을 전제로, 표준 타입만 쓴다.
--- 상품 ID(P1001~)는 프론트 사진 매핑(src/data/images.ts)과 맞춘다.
+-- 상품 ID(P1001~)는 프론트 사진 매핑(web/src/data/images.ts)과 맞춘다.
 
 CREATE TABLE brands (
   brand_id      serial PRIMARY KEY,
@@ -38,7 +38,7 @@ CREATE TABLE products (
   tags          text[] NOT NULL DEFAULT '{}',  -- best, vegan ...
   rating_avg    numeric(2,1),
   review_count  int NOT NULL DEFAULT 0,
-  image_key     text,                          -- public/products/ 파일명 (없으면 일러스트)
+  image_key     text,                          -- web/public/products/ 파일명 (없으면 일러스트)
   launched_at   date,
   updated_at    timestamptz NOT NULL DEFAULT now()
 );
