@@ -1,0 +1,562 @@
+[
+ {
+  "id": "M001",
+  "name": "정서연",
+  "state": "대구",
+  "tier": "VIP",
+  "skinType": "oily",
+  "concerns": [
+   "brightening",
+   "acne"
+  ],
+  "tone": "neutral",
+  "points": 1897,
+  "joined": "2024-01-13"
+ },
+ {
+  "id": "M002",
+  "name": "최지우",
+  "state": "제주",
+  "tier": "골드",
+  "skinType": "sensitive",
+  "concerns": [
+   "anti-aging",
+   "pores"
+  ],
+  "tone": "neutral",
+  "points": 3085,
+  "joined": "2026-12-08"
+ },
+ {
+  "id": "M003",
+  "name": "조하윤",
+  "state": "대구",
+  "tier": "그린",
+  "skinType": "dry",
+  "concerns": [
+   "anti-aging",
+   "redness"
+  ],
+  "tone": "warm",
+  "points": 576,
+  "joined": "2024-01-18"
+ },
+ {
+  "id": "M004",
+  "name": "장민서",
+  "state": "인천",
+  "tier": "골드",
+  "skinType": "dry",
+  "concerns": [
+   "redness",
+   "anti-aging"
+  ],
+  "tone": "warm",
+  "points": 718,
+  "joined": "2026-04-14"
+ },
+ {
+  "id": "M005",
+  "name": "한수아",
+  "state": "서울",
+  "tier": "웰컴",
+  "skinType": "sensitive",
+  "concerns": [
+   "hydration",
+   "redness"
+  ],
+  "tone": "warm",
+  "points": 717,
+  "joined": "2025-08-01"
+ },
+ {
+  "id": "M006",
+  "name": "장지민",
+  "state": "제주",
+  "tier": "골드",
+  "skinType": "normal",
+  "concerns": [
+   "redness",
+   "dullness"
+  ],
+  "tone": "cool",
+  "points": 1513,
+  "joined": "2024-05-18"
+ },
+ {
+  "id": "M007",
+  "name": "오예린",
+  "state": "대구",
+  "tier": "VIP",
+  "skinType": "sensitive",
+  "concerns": [
+   "hydration",
+   "acne"
+  ],
+  "tone": "neutral",
+  "points": 3708,
+  "joined": "2026-06-21"
+ },
+ {
+  "id": "M008",
+  "name": "정채원",
+  "state": "대구",
+  "tier": "그린",
+  "skinType": "normal",
+  "concerns": [
+   "brightening",
+   "dullness"
+  ],
+  "tone": "cool",
+  "points": 1721,
+  "joined": "2026-03-27"
+ },
+ {
+  "id": "M009",
+  "name": "조다은",
+  "state": "부산",
+  "tier": "그린",
+  "skinType": "normal",
+  "concerns": [
+   "acne",
+   "dullness"
+  ],
+  "tone": "neutral",
+  "points": 3629,
+  "joined": "2025-11-14"
+ },
+ {
+  "id": "M010",
+  "name": "이유나",
+  "state": "서울",
+  "tier": "웰컴",
+  "skinType": "dry",
+  "concerns": [
+   "pores",
+   "brightening"
+  ],
+  "tone": "neutral",
+  "points": 882,
+  "joined": "2025-03-25"
+ },
+ {
+  "id": "M011",
+  "name": "한소율",
+  "state": "부산",
+  "tier": "웰컴",
+  "skinType": "normal",
+  "concerns": [
+   "redness",
+   "anti-aging"
+  ],
+  "tone": "warm",
+  "points": 1793,
+  "joined": "2024-02-02"
+ },
+ {
+  "id": "M012",
+  "name": "정하은",
+  "state": "대전",
+  "tier": "웰컴",
+  "skinType": "normal",
+  "concerns": [
+   "anti-aging",
+   "dullness"
+  ],
+  "tone": "neutral",
+  "points": 415,
+  "joined": "2026-02-23"
+ },
+ {
+  "id": "M013",
+  "name": "정윤서",
+  "state": "제주",
+  "tier": "그린",
+  "skinType": "oily",
+  "concerns": [
+   "hydration",
+   "brightening"
+  ],
+  "tone": "neutral",
+  "points": 2635,
+  "joined": "2026-07-10"
+ },
+ {
+  "id": "M014",
+  "name": "강가은",
+  "state": "부산",
+  "tier": "그린",
+  "skinType": "sensitive",
+  "concerns": [
+   "brightening",
+   "redness"
+  ],
+  "tone": "cool",
+  "points": 2356,
+  "joined": "2025-06-19"
+ },
+ {
+  "id": "M015",
+  "name": "윤지아",
+  "state": "대구",
+  "tier": "VIP",
+  "skinType": "combination",
+  "concerns": [
+   "brightening",
+   "pores"
+  ],
+  "tone": "cool",
+  "points": 1330,
+  "joined": "2026-01-26"
+ },
+ {
+  "id": "M016",
+  "name": "오나연",
+  "state": "부산",
+  "tier": "VIP",
+  "skinType": "normal",
+  "concerns": [
+   "brightening",
+   "acne"
+  ],
+  "tone": "neutral",
+  "points": 3742,
+  "joined": "2025-07-07"
+ },
+ {
+  "id": "M017",
+  "name": "이서아",
+  "state": "대구",
+  "tier": "VIP",
+  "skinType": "combination",
+  "concerns": [
+   "brightening",
+   "hydration"
+  ],
+  "tone": "neutral",
+  "points": 189,
+  "joined": "2025-04-18"
+ },
+ {
+  "id": "M018",
+  "name": "최예나",
+  "state": "인천",
+  "tier": "골드",
+  "skinType": "combination",
+  "concerns": [
+   "redness",
+   "dullness"
+  ],
+  "tone": "neutral",
+  "points": 2687,
+  "joined": "2026-02-16"
+ },
+ {
+  "id": "M019",
+  "name": "이수빈",
+  "state": "경기",
+  "tier": "그린",
+  "skinType": "normal",
+  "concerns": [
+   "redness",
+   "acne"
+  ],
+  "tone": "warm",
+  "points": 1755,
+  "joined": "2025-06-20"
+ },
+ {
+  "id": "M020",
+  "name": "박다인",
+  "state": "대전",
+  "tier": "그린",
+  "skinType": "oily",
+  "concerns": [
+   "dullness",
+   "redness"
+  ],
+  "tone": "neutral",
+  "points": 2038,
+  "joined": "2025-09-05"
+ },
+ {
+  "id": "M021",
+  "name": "장도윤",
+  "state": "경기",
+  "tier": "골드",
+  "skinType": "sensitive",
+  "concerns": [
+   "dullness",
+   "acne"
+  ],
+  "tone": "cool",
+  "points": 2759,
+  "joined": "2026-08-16"
+ },
+ {
+  "id": "M022",
+  "name": "강민준",
+  "state": "대전",
+  "tier": "그린",
+  "skinType": "sensitive",
+  "concerns": [
+   "brightening",
+   "pores"
+  ],
+  "tone": "neutral",
+  "points": 1360,
+  "joined": "2026-04-18"
+ },
+ {
+  "id": "M023",
+  "name": "한서준",
+  "state": "제주",
+  "tier": "그린",
+  "skinType": "normal",
+  "concerns": [
+   "anti-aging",
+   "brightening"
+  ],
+  "tone": "warm",
+  "points": 1460,
+  "joined": "2024-06-08"
+ },
+ {
+  "id": "M024",
+  "name": "한지호",
+  "state": "대전",
+  "tier": "웰컴",
+  "skinType": "sensitive",
+  "concerns": [
+   "pores",
+   "redness"
+  ],
+  "tone": "warm",
+  "points": 60,
+  "joined": "2024-09-03"
+ },
+ {
+  "id": "M025",
+  "name": "임현우",
+  "state": "인천",
+  "tier": "VIP",
+  "skinType": "dry",
+  "concerns": [
+   "anti-aging",
+   "redness"
+  ],
+  "tone": "warm",
+  "points": 126,
+  "joined": "2026-03-26"
+ },
+ {
+  "id": "M026",
+  "name": "조준서",
+  "state": "대구",
+  "tier": "그린",
+  "skinType": "normal",
+  "concerns": [
+   "anti-aging",
+   "brightening"
+  ],
+  "tone": "warm",
+  "points": 3248,
+  "joined": "2026-10-26"
+ },
+ {
+  "id": "M027",
+  "name": "장태윤",
+  "state": "부산",
+  "tier": "그린",
+  "skinType": "combination",
+  "concerns": [
+   "hydration",
+   "pores"
+  ],
+  "tone": "cool",
+  "points": 2366,
+  "joined": "2025-12-05"
+ },
+ {
+  "id": "M028",
+  "name": "김시우",
+  "state": "대구",
+  "tier": "VIP",
+  "skinType": "dry",
+  "concerns": [
+   "acne",
+   "hydration"
+  ],
+  "tone": "cool",
+  "points": 2747,
+  "joined": "2026-09-02"
+ },
+ {
+  "id": "M029",
+  "name": "강은호",
+  "state": "인천",
+  "tier": "그린",
+  "skinType": "combination",
+  "concerns": [
+   "redness",
+   "brightening"
+  ],
+  "tone": "warm",
+  "points": 3022,
+  "joined": "2025-06-17"
+ },
+ {
+  "id": "M030",
+  "name": "김하람",
+  "state": "대구",
+  "tier": "VIP",
+  "skinType": "sensitive",
+  "concerns": [
+   "brightening",
+   "acne"
+  ],
+  "tone": "cool",
+  "points": 3359,
+  "joined": "2024-12-20"
+ },
+ {
+  "id": "M031",
+  "name": "윤서연",
+  "state": "부산",
+  "tier": "웰컴",
+  "skinType": "oily",
+  "concerns": [
+   "dullness",
+   "hydration"
+  ],
+  "tone": "warm",
+  "points": 631,
+  "joined": "2024-09-05"
+ },
+ {
+  "id": "M032",
+  "name": "정지우",
+  "state": "경기",
+  "tier": "골드",
+  "skinType": "oily",
+  "concerns": [
+   "brightening",
+   "dullness"
+  ],
+  "tone": "cool",
+  "points": 1747,
+  "joined": "2025-10-17"
+ },
+ {
+  "id": "M033",
+  "name": "임하윤",
+  "state": "서울",
+  "tier": "VIP",
+  "skinType": "combination",
+  "concerns": [
+   "dullness",
+   "hydration"
+  ],
+  "tone": "cool",
+  "points": 1374,
+  "joined": "2026-11-22"
+ },
+ {
+  "id": "M034",
+  "name": "이민서",
+  "state": "서울",
+  "tier": "웰컴",
+  "skinType": "dry",
+  "concerns": [
+   "acne",
+   "dullness"
+  ],
+  "tone": "cool",
+  "points": 217,
+  "joined": "2025-09-13"
+ },
+ {
+  "id": "M035",
+  "name": "윤수아",
+  "state": "대구",
+  "tier": "웰컴",
+  "skinType": "normal",
+  "concerns": [
+   "hydration",
+   "pores"
+  ],
+  "tone": "warm",
+  "points": 1295,
+  "joined": "2024-11-27"
+ },
+ {
+  "id": "M036",
+  "name": "강지민",
+  "state": "제주",
+  "tier": "그린",
+  "skinType": "normal",
+  "concerns": [
+   "pores",
+   "brightening"
+  ],
+  "tone": "warm",
+  "points": 1666,
+  "joined": "2024-09-13"
+ },
+ {
+  "id": "M037",
+  "name": "윤예린",
+  "state": "인천",
+  "tier": "그린",
+  "skinType": "combination",
+  "concerns": [
+   "pores",
+   "redness"
+  ],
+  "tone": "cool",
+  "points": 57,
+  "joined": "2025-09-04"
+ },
+ {
+  "id": "M038",
+  "name": "임채원",
+  "state": "부산",
+  "tier": "그린",
+  "skinType": "normal",
+  "concerns": [
+   "hydration",
+   "acne"
+  ],
+  "tone": "cool",
+  "points": 3607,
+  "joined": "2024-05-22"
+ },
+ {
+  "id": "M039",
+  "name": "김다은",
+  "state": "대구",
+  "tier": "그린",
+  "skinType": "normal",
+  "concerns": [
+   "hydration",
+   "acne"
+  ],
+  "tone": "cool",
+  "points": 277,
+  "joined": "2025-03-25"
+ },
+ {
+  "id": "M040",
+  "name": "오유나",
+  "state": "대구",
+  "tier": "웰컴",
+  "skinType": "combination",
+  "concerns": [
+   "pores",
+   "brightening"
+  ],
+  "tone": "warm",
+  "points": 467,
+  "joined": "2025-09-05"
+ }
+]
