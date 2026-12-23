@@ -34,9 +34,9 @@ const out = (name, cols) => { files[name] = { cols, rows: [] }; return (row) => 
 // ---- 기준 데이터 ----
 const SKIN = ["dry", "oily", "combination", "sensitive", "normal"];
 const CONCERNS = ["hydration", "acne", "redness", "brightening", "pores", "anti-aging", "dullness", "barrier"];
-const site = JSON.parse(readFileSync(join(root, "src/data/products.json"), "utf8"));
-const siteMembers = JSON.parse(readFileSync(join(root, "src/data/members.json"), "utf8"));
-const imagesTs = readFileSync(join(root, "src/data/images.ts"), "utf8");
+const site = JSON.parse(readFileSync(join(root, "web/src/data/products.json"), "utf8"));
+const siteMembers = JSON.parse(readFileSync(join(root, "web/src/data/members.json"), "utf8"));
+const imagesTs = readFileSync(join(root, "web/src/data/images.ts"), "utf8");
 const imageOf = {};
 for (const m of imagesTs.split("export const PRODUCT_HOVER")[0].matchAll(/ids\(\[([^\]]+)\],\s*"([^"]+)"\)/g)) for (const id of m[1].match(/P\d+/g)) imageOf[id] = m[2];
 
@@ -319,7 +319,7 @@ for (let i = 0; i < N_REV; i++) {
 }
 
 // ---- FAQ ----
-const faqTs = readFileSync(join(root, "src/data/faq.ts"), "utf8");
+const faqTs = readFileSync(join(root, "web/src/data/faq.ts"), "utf8");
 const faq = out("faq", ["category", "question", "answer"]);
 for (const m of faqTs.matchAll(/id: "([^"]+)"[^}]*?q: "([^"]+)", a: "([^"]+)"/g)) faq({ category: m[1].split("-")[0], question: m[2], answer: m[3] });
 

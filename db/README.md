@@ -32,7 +32,7 @@ docker compose -f db/docker-compose.yml up -d
 - `product_view`: 할인가·가용 재고를 계산한 조회용 뷰.
 
 ## 데이터 출처
-- P1001~P1112는 사이트 상품(`src/data/products.json`)과 같다. 사진도 이 ID로 매핑.
+- P1001~P1112는 사이트 상품(`web/src/data/products.json`)과 같다. 사진도 이 ID로 매핑.
 - 나머지는 생성기가 만든 가상 데이터. 실제 브랜드명·이미지·실존 인물 정보는 쓰지 않는다. (예외: 아래 Sephora 데이터)
 - 성분명은 INCI·식약처 표준명 표기를 따랐지만 상품별 배합은 데모 값이다.
 

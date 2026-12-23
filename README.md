@@ -2,7 +2,7 @@
 
 # gyeol
 
-AI 피부 진단과 상담을 제공하는 글로벌 뷰티 커머스
+Next.js 기반 뷰티 커머스와 LLM 라우팅 AI 상담 챗봇
 
 [데모 보기](https://heeyeon-yang.github.io/gyeol-beauty-commerce/)
 
@@ -45,7 +45,7 @@ flowchart LR
 
 | 폴더 | 내용 |
 |---|---|
-| `src`, `public` | 쇼핑몰 화면 |
+| [`web`](web) | 쇼핑몰 화면 |
 | [`server`](server) | AI 상담 API |
 | [`dify`](dify) | Dify 챗봇 워크플로와 지식베이스 |
 | [`db`](db) | PostgreSQL 스키마와 초기 데이터 생성 |

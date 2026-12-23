@@ -1,8 +1,8 @@
 // 프론트와 같은 더미 데이터를 그대로 사용 (실서비스에선 DynamoDB / RDS 조회로 교체)
-import productsJson from "../../src/data/products.json" with { type: "json" };
-import membersJson from "../../src/data/members.json" with { type: "json" };
-import ordersJson from "../../src/data/orders.json" with { type: "json" };
-import { FAQ } from "../../src/data/faq";
+import productsJson from "../../web/src/data/products.json" with { type: "json" };
+import membersJson from "../../web/src/data/members.json" with { type: "json" };
+import ordersJson from "../../web/src/data/orders.json" with { type: "json" };
+import { FAQ } from "../../web/src/data/faq";
 
 export type Product = (typeof productsJson)[number] & { tone?: string; season?: string; shade?: string; hex?: string; line?: string };
 export type Member = (typeof membersJson)[number];

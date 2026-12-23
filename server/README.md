@@ -31,7 +31,7 @@ copy .env.example .env   # 맥/리눅스는 cp
 npm run dev              # localhost:8787/chat (기본 AI_MODE=mock, 비용 0)
 npm test                 # 경로·비용 요약 출력
 ```
-프론트에서 쓰려면 루트에 `.env.local` 만들고 `NEXT_PUBLIC_CHAT_API=http://localhost:8787/chat` 넣은 뒤 `npm run dev` 재시작.
+프론트에서 쓰려면 `web`에 `.env.local` 만들고 `NEXT_PUBLIC_CHAT_API=http://localhost:8787/chat` 넣은 뒤 `npm run dev` 재시작.
 
 ## 실제 Bedrock 켜기
 1. 팀 AWS 계정 Bedrock 콘솔에서 Haiku 5.5, Sonnet 5 모델 액세스 신청
