@@ -2,7 +2,7 @@
 
 # gyeol
 
-Next.js 기반 뷰티 커머스와 LLM 라우팅 AI 상담 챗봇
+AI 상담 챗봇을 포함한 뷰티 커머스 웹 애플리케이션
 
 [데모 보기](https://heeyeon-yang.github.io/gyeol-beauty-commerce/)
 
